@@ -1,7 +1,7 @@
 namespace widgets_breadcrumb;
 
 import std;
-import .internal.core;
+import .internal.widgets_breadcrumb_core;
 
 struct BreadcrumbState {
     depth:     i64  = 4,
@@ -33,7 +33,7 @@ fn navigate_path(state: BreadcrumbState&, target_depth: i64) -> NavResult {
     if target_depth == state.depth {
         return NavResult { ok: true, rc: 0, new_depth: state.depth, popped: 0 };
     }
-    let popped = core::steps_up(state.depth, target_depth);
+    let popped = widgets_breadcrumb_core::steps_up(state.depth, target_depth);
     state.depth = target_depth;
     state.nav_count += 1;
     return NavResult { ok: true, rc: 0, new_depth: target_depth, popped: popped };
