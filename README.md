@@ -1,6 +1,6 @@
 # k-widgets-breadcrumb
 
-K1237 · 路径导航 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1237 · 路径导航 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 面包屑路径导航截断器，点击祖先层级时精确回退深度并禁止跨越当前深度或禁用态导航。
 
@@ -11,7 +11,7 @@ K1237 · 路径导航 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import widgets_breadcrumb;`：
 
 ```sh
-k add kense-labs/k-widgets-breadcrumb --version "^0.1.0"
+k add kense-labs/k-widgets-breadcrumb --version "^0.1.1"
 k lock
 k audit
 ```
