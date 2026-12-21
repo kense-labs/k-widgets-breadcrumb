@@ -16,14 +16,14 @@ struct NavResult {
     popped:    i64  = 0,
 }
 
-fn breadcrumb_diagnostic(rc: i64) -> const u8[:] {
+inline fn breadcrumb_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "breadcrumb_disabled"; }
     if rc == 2 { return "invalid_target_depth"; }
     return "unknown_error";
 }
 
-fn navigate_path(state: BreadcrumbState&, target_depth: i64) -> NavResult {
+inline fn navigate_path(state: BreadcrumbState&, target_depth: i64) -> NavResult {
     if state.disabled {
         return NavResult { ok: false, rc: 1, new_depth: state.depth, popped: 0 };
     }
